@@ -1,0 +1,1 @@
+Main: The Main class serves as the entry point for the program. It initiates the Swing GUI by launching the LoginWindow when the program is executed.

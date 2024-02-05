@@ -1,0 +1,1 @@
+The MortgageCalculator class contains the main method for calculating mortgage-related financial details. It calculates monthly payments, sorts amortization schedules, calculates total interest paid, and searches for specific balance amounts.

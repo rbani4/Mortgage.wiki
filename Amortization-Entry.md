@@ -1,0 +1,1 @@
+AmortizationEntry: An AmortizationEntry object represents a single entry in an amortization schedule, storing information about a specific month's payments and balance.

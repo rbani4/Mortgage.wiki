@@ -1,0 +1,1 @@
+AmortizationTableModel: An implementation of the TableModel interface, this class defines the structure and content of the table used to display the amortization schedule in AmortizationScheduleGUI.

@@ -1,0 +1,1 @@
+AmortizationSchedule: The AmortizationSchedule class generates an amortization schedule for a given mortgage loan, which includes monthly payment details. It also provides methods for sorting the schedule and searching for a specific balance.

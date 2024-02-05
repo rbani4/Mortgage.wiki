@@ -1,0 +1,1 @@
+Calculator: The Calculator class provides a utility for calculating the total interest paid over a list of balances, primarily used in the mortgage calculation process.
